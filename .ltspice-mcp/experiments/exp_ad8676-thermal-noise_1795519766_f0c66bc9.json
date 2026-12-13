@@ -1,0 +1,214 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "experiment",
+  "job_id": "exp_ad8676-thermal-noise_1795519766_f0c66bc9",
+  "request_id": "ad8676-thermal-noise-sweep-2",
+  "fingerprint": "454e31f12b31ecd6e49010319a94a7cafc5196a90b0348b601e76e587638825b",
+  "canonicalizer_version": 6,
+  "control_token": "gkeoEhHnKIcYwjx8mYsFd8_useD0vOxCPTRY6DHPbEs",
+  "pid": 23708,
+  "owner_start": {
+    "pid": 23708,
+    "start_marker": "birth:0x1.ac1540927db81p+30"
+  },
+  "simulator": "LTspice",
+  "status": "completed_with_failures",
+  "started_at": "2026-11-24T06:29:28.725863-05:00",
+  "completed_at": "2026-11-24T06:29:28.973863-05:00",
+  "error": null,
+  "output_folder": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795519766_f0c66bc9",
+  "simulator_executable": {
+    "path": "C:\\Users\\LiJinTao\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe",
+    "sha256": "0b64462b25fc4cee94e8026e0450ccdd76adf28944c7af29c2e3885a2fe57b04",
+    "bytes": 68078192,
+    "modified": "2025-12-14T22:09:50-05:00"
+  },
+  "completeness": {
+    "declared": 1,
+    "expanded": 1,
+    "submitted": 0,
+    "produced": 0,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 1,
+    "reused": 0
+  },
+  "cases": [
+    {
+      "case_id": "AD8676_thermal_noise-case-0000",
+      "run_index": 0,
+      "circuit": "AD8676_thermal_noise",
+      "circuit_path": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
+      "staged_deck": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795519766_f0c66bc9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-ca2dff61d93b.net",
+      "deck_sha256": "",
+      "assignments": {},
+      "status": "skipped",
+      "raw_file": null,
+      "log_file": null,
+      "other_raws": [],
+      "error": "1 blocking lint finding(s) prevented simulator submission",
+      "failure_code": "lint_blocked",
+      "failure_evidence": null,
+      "observations": [
+        {
+          "code": "live_include",
+          "kind": "provenance",
+          "detail": "Reference 'AD8676.lib' will be read live; its content is not covered by the staged snapshot hash.",
+          "evidence": {
+            "file": "D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\ad8676-thermal-noise.run-ca2dff61d93b.net",
+            "reference": "AD8676.lib",
+            "reason": "referenced file does not exist: D:\\WORK\\LTspice\\AD8676\\AD8676.lib"
+          }
+        }
+      ],
+      "submitted_at": null,
+      "completed_at": null,
+      "run_token": "exp_ad8676-thermal-noise_1795519766_f0c66bc9_case_0",
+      "step_index": null,
+      "step_values": {},
+      "native_statistics": null,
+      "simulator_version": null,
+      "recovery": null
+    }
+  ],
+  "sources": [
+    {
+      "circuit": "AD8676_thermal_noise",
+      "path": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
+      "sha256": "9acc7c4efdc2effaa5420141cb9698fe3c5d32ca1dec47d3597908989c80bdd1",
+      "staged_deck": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795519766_f0c66bc9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-ca2dff61d93b.net",
+      "manifest": [
+        {
+          "path": "D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\ad8676-thermal-noise.run-ca2dff61d93b.net",
+          "sha256": "c842372e62142d6195ebeb7b9245b8a489bad1bc34ffc0ea1125991bcecabd48",
+          "staged": true,
+          "live": false,
+          "staged_path": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795519766_f0c66bc9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-ca2dff61d93b.net",
+          "reason": null,
+          "section": null
+        },
+        {
+          "path": "D:\\WORK\\LTspice\\AD8676\\AD8676.lib",
+          "sha256": "",
+          "staged": false,
+          "live": true,
+          "staged_path": null,
+          "reason": "referenced file does not exist: D:\\WORK\\LTspice\\AD8676\\AD8676.lib",
+          "section": null
+        },
+        {
+          "path": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
+          "sha256": "9acc7c4efdc2effaa5420141cb9698fe3c5d32ca1dec47d3597908989c80bdd1",
+          "staged": true,
+          "live": false,
+          "staged_path": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795519766_f0c66bc9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\AD8676_thermal_noise.asc",
+          "reason": null,
+          "section": null
+        }
+      ],
+      "linter_version": "12",
+      "simulator": "LTspice",
+      "dialect": "ltspice",
+      "lint_findings": [
+        {
+          "rule_id": "model-missing",
+          "severity": "error",
+          "ok": false,
+          "evidence": {
+            "model": "AD8676",
+            "directive": "X\u00a7U1 N002 OUT +V -V OUT AD8676",
+            "declared_models": []
+          },
+          "at": {
+            "file": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795519766_f0c66bc9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-ca2dff61d93b.net",
+            "line": 7
+          },
+          "subject": "X\u00a7U1"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "case_id": "AD8676_thermal_noise-case-0000",
+      "code": "lint_blocked",
+      "message": "1 blocking lint finding(s) prevented simulator submission"
+    }
+  ],
+  "observations": [],
+  "artifacts": [],
+  "analysis": {
+    "status": "completed",
+    "request": {
+      "step": null,
+      "all_steps": true,
+      "dialect": null,
+      "plot_index": null,
+      "recipes": [
+        {
+          "key": "meas",
+          "metric": "measurements"
+        }
+      ],
+      "group_by": [],
+      "include": null
+    },
+    "result": {
+      "schema": "ltspice-mcp/store",
+      "store_version": 4,
+      "kind": "attached-analysis",
+      "top": {
+        "outcome": "partial",
+        "coverage": {
+          "runs_requested": 1,
+          "runs_analyzed": 0,
+          "missing_cases": {
+            "items": [
+              {
+                "label": "experiment",
+                "case_id": "AD8676_thermal_noise-case-0000",
+                "run_index": 0,
+                "code": "raw_not_produced",
+                "detail": "status 'skipped' (lint_blocked): 1 blocking lint finding(s) prevented simulator submission"
+              }
+            ],
+            "total": 1,
+            "returned": 1,
+            "truncated": false,
+            "next_cursor": null
+          }
+        },
+        "observations": [],
+        "failures": [],
+        "source_hashes": [],
+        "result_set_id": "rs_9d0a3056c3555aaf4212486af6179e41",
+        "cursor": null,
+        "next": null
+      },
+      "results": {
+        "meas": {
+          "facts": {
+            "metric": "measurements",
+            "reduced": [],
+            "warnings": []
+          },
+          "answer_rows": [],
+          "answer_total": 0,
+          "surface": "values",
+          "projection_presence": {}
+        }
+      },
+      "missing_offset": 0,
+      "coverage_cursor_base": "eyJib2R5Ijp7ImludHJhX2l0ZW0iOjAsIm1pc3Npbmdfb2Zmc2V0IjowLCJwb3NpdGlvbiI6MSwicmVzdWx0X3NldF9pZCI6InJzXzlkMGEzMDU2YzM1NTVhYWY0MjEyNDg2YWY2MTc5ZTQxIiwidmlldyI6eyJmaWVsZHMiOlsic291cmNlIiwiY2FzZV9pZCIsInJ1bl9pbmRleCIsInN0ZXBfaW5kZXgiLCJzdGVwX3ZhbHVlcyIsImFzc2lnbm1lbnRzIiwiY2lyY3VpdCIsImRlY2tfc2hhMjU2IiwicGxvdF9pbmRleCIsImRpYWxlY3QiLCJzbmFwc2hvdF9pZCIsInZhbHVlIl19LCJ3b3JrX2hhc2giOiIwZTQ3ZWZkYzg5NDAyZDVkZDUzODlmNTNjYTYzYTgzNDU3ZGE4NTkzNzJmZWJlMjdiMzg2YjViYjAyYmM4ZjU1In0sImNoZWNrIjoiNTk0NWMxNWYxYWViNjkyZmM2ZGFjZmExNTgyMjc2YzYzN2Y4NDFiZjVmMGRiZmM2MzY3MjY1YWE3NWIxZGVjZCJ9",
+      "natural_cursor_base": "eyJib2R5Ijp7ImludHJhX2l0ZW0iOjAsIm1pc3Npbmdfb2Zmc2V0IjoxLCJwb3NpdGlvbiI6MSwicmVzdWx0X3NldF9pZCI6InJzXzlkMGEzMDU2YzM1NTVhYWY0MjEyNDg2YWY2MTc5ZTQxIiwidmlldyI6eyJmaWVsZHMiOlsic291cmNlIiwiY2FzZV9pZCIsInJ1bl9pbmRleCIsInN0ZXBfaW5kZXgiLCJzdGVwX3ZhbHVlcyIsImFzc2lnbm1lbnRzIiwiY2lyY3VpdCIsImRlY2tfc2hhMjU2IiwicGxvdF9pbmRleCIsImRpYWxlY3QiLCJzbmFwc2hvdF9pZCIsInZhbHVlIl19LCJ3b3JrX2hhc2giOiIwZTQ3ZWZkYzg5NDAyZDVkZDUzODlmNTNjYTYzYTgzNDU3ZGE4NTkzNzJmZWJlMjdiMzg2YjViYjAyYmM4ZjU1In0sImNoZWNrIjoiODA1ZjRkYzM0ZGE2YTAwMzYxMDY2NGJkOGYwMTJhMGYwMDlkNThkMjQzZDIzMTY2MDAzMjY4ZjEwOWUzZDgyNiJ9",
+      "natural_has_next": false,
+      "natural_deferred": false
+    },
+    "error": null,
+    "started_at": "2026-11-24T06:29:28.873239-05:00",
+    "completed_at": "2026-11-24T06:29:28.973837-05:00",
+    "observations": []
+  },
+  "recovery": null
+}

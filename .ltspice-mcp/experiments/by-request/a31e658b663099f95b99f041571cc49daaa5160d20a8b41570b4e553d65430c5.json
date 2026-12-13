@@ -1,0 +1,10 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "request-index",
+  "request_id": "ad8676-r2-vin-tran-1",
+  "fingerprint": "82408d5110dee08e8accfd973aaa10b2dda3fca59c21c4f95e4095bd5268b237",
+  "canonicalizer_version": 6,
+  "job_id": "exp_ad8676-thermal-noise_1795599461_93b04fb3",
+  "created_at": "2026-11-25T04:37:43.222407-05:00"
+}

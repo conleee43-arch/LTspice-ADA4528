@@ -1,0 +1,17 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\WORK\LTspice\.ltspice-mcp\runs\exp_opamp-test_1795509989_92397943\exp_opamp-test_1795509989_92397943_case_0.cir
+Start Time: Tue Nov 24 16:46:30 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.075 seconds.
+
+Files loaded:
+D:\WORK\LTspice\.ltspice-mcp\runs\exp_opamp-test_1795509989_92397943\exp_opamp-test_1795509989_92397943_case_0.cir
+
+vout_pp: PP(V(out) )=5.99970436096 FROM 0.001 TO 0.005
+vin_pp: PP(V(in) )=2 FROM 0.001 TO 0.005
+gain_tran: Vout_pp/Vin_pp=2.99985218048

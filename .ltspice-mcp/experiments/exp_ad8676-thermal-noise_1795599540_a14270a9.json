@@ -1,0 +1,245 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "experiment",
+  "job_id": "exp_ad8676-thermal-noise_1795599540_a14270a9",
+  "request_id": "ad8676-r2-vin-tran-3",
+  "fingerprint": "b7c67a0f86c1a2b36f00b713721ce4bb68891c8772bd2aa0f6c412d74d73535f",
+  "canonicalizer_version": 6,
+  "control_token": "A8UZy_UCO0U5IbWapzN8PHR57h9Zu0m4QwdTvwL5reA",
+  "pid": 14996,
+  "owner_start": {
+    "pid": 14996,
+    "start_marker": "birth:0x1.ac1a355d9603dp+30"
+  },
+  "simulator": "LTspice",
+  "status": "completed_with_failures",
+  "started_at": "2026-11-25T04:39:02.903224-05:00",
+  "completed_at": "2026-11-25T04:39:04.198763-05:00",
+  "error": null,
+  "output_folder": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9",
+  "simulator_executable": {
+    "path": "C:\\Users\\LiJinTao\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe",
+    "sha256": "0b64462b25fc4cee94e8026e0450ccdd76adf28944c7af29c2e3885a2fe57b04",
+    "bytes": 68078192,
+    "modified": "2025-12-14T22:09:50-05:00"
+  },
+  "completeness": {
+    "declared": 1,
+    "expanded": 1,
+    "submitted": 1,
+    "produced": 0,
+    "failed": 1,
+    "cancelled": 0,
+    "skipped": 0,
+    "reused": 0
+  },
+  "cases": [
+    {
+      "case_id": "AD8676_thermal_noise-case-0000",
+      "run_index": 0,
+      "circuit": "AD8676_thermal_noise",
+      "circuit_path": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
+      "staged_deck": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\case-0000.net",
+      "deck_sha256": "e5ee5d28d3e631b5a549677f38c9ee0a5453c784013fc022af0d441f341ec96a",
+      "assignments": {},
+      "status": "failed",
+      "raw_file": null,
+      "log_file": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\exp_ad8676-thermal-noise_1795599540_a14270a9_case_0.fail",
+      "other_raws": [],
+      "error": "Simulation failed (no output generated)\n\nLog excerpt:\nd:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\exp_ad8676-thermal-noise_1795599540_a14270a9_case_0.net(34): File not found.\n.lib D:\\WORK\\LTspice\\AD8676\\AD8676.lib\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSimulator exit code: 1",
+      "failure_code": "missing_include",
+      "failure_evidence": {
+        "missing_includes": [
+          "D:\\WORK\\LTspice\\AD8676\\AD8676.lib"
+        ],
+        "exit_code": 1
+      },
+      "observations": [
+        {
+          "code": "live_include",
+          "kind": "provenance",
+          "detail": "Reference 'AD8676.lib' will be read live; its content is not covered by the staged snapshot hash.",
+          "evidence": {
+            "file": "D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\ad8676-thermal-noise.run-0ab45fb19945.net",
+            "reference": "AD8676.lib",
+            "reason": "referenced file does not exist: D:\\WORK\\LTspice\\AD8676\\AD8676.lib"
+          }
+        }
+      ],
+      "submitted_at": "2026-11-25T04:39:03.085316-05:00",
+      "completed_at": "2026-11-25T04:39:04.134028-05:00",
+      "run_token": "exp_ad8676-thermal-noise_1795599540_a14270a9_case_0",
+      "step_index": null,
+      "step_values": {},
+      "native_statistics": null,
+      "simulator_version": null,
+      "recovery": null
+    }
+  ],
+  "sources": [
+    {
+      "circuit": "AD8676_thermal_noise",
+      "path": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
+      "sha256": "e51cf9ccdef83aea844745f47583c1ac191f9fbdc901cb078d1f061571b6e624",
+      "staged_deck": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-0ab45fb19945.net",
+      "manifest": [
+        {
+          "path": "D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\ad8676-thermal-noise.run-0ab45fb19945.net",
+          "sha256": "0975cd742cb5b81b3470877da52a9b94b16a6c3666f63d44742c2e978d7c9ea0",
+          "staged": true,
+          "live": false,
+          "staged_path": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-0ab45fb19945.net",
+          "reason": null,
+          "section": null
+        },
+        {
+          "path": "D:\\WORK\\LTspice\\AD8676\\AD8676.lib",
+          "sha256": "",
+          "staged": false,
+          "live": true,
+          "staged_path": null,
+          "reason": "referenced file does not exist: D:\\WORK\\LTspice\\AD8676\\AD8676.lib",
+          "section": null
+        },
+        {
+          "path": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
+          "sha256": "e51cf9ccdef83aea844745f47583c1ac191f9fbdc901cb078d1f061571b6e624",
+          "staged": true,
+          "live": false,
+          "staged_path": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\AD8676_thermal_noise.asc",
+          "reason": null,
+          "section": null
+        }
+      ],
+      "linter_version": "12",
+      "simulator": "LTspice",
+      "dialect": "ltspice",
+      "lint_findings": [
+        {
+          "rule_id": "model-missing",
+          "severity": "error",
+          "ok": false,
+          "evidence": {
+            "model": "AD8676",
+            "directive": "X\u00a7U1 VREF_2V1 N001 +V -V N002 AD8676",
+            "declared_models": []
+          },
+          "at": {
+            "file": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-0ab45fb19945.net",
+            "line": 5
+          },
+          "subject": "X\u00a7U1"
+        },
+        {
+          "rule_id": "model-missing",
+          "severity": "error",
+          "ok": false,
+          "evidence": {
+            "model": "AD8676",
+            "directive": "X\u00a7U2 N004 N003 +V -V N003 AD8676",
+            "declared_models": []
+          },
+          "at": {
+            "file": "d:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\staged\\AD8676_thermal_noise\\root-0\\AD8676\\ad8676-thermal-noise.run-0ab45fb19945.net",
+            "line": 14
+          },
+          "subject": "X\u00a7U2"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "case_id": "AD8676_thermal_noise-case-0000",
+      "code": "missing_include",
+      "message": "Simulation failed (no output generated)\n\nLog excerpt:\nd:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\exp_ad8676-thermal-noise_1795599540_a14270a9_case_0.net(34): File not found.\n.lib D:\\WORK\\LTspice\\AD8676\\AD8676.lib\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSimulator exit code: 1",
+      "evidence": {
+        "missing_includes": [
+          "D:\\WORK\\LTspice\\AD8676\\AD8676.lib"
+        ],
+        "exit_code": 1
+      }
+    }
+  ],
+  "observations": [],
+  "artifacts": [],
+  "analysis": {
+    "status": "completed",
+    "request": {
+      "step": null,
+      "all_steps": false,
+      "dialect": null,
+      "plot_index": null,
+      "recipes": [
+        {
+          "key": "meas",
+          "metric": "measurements"
+        }
+      ],
+      "group_by": [],
+      "include": {
+        "per_run": null,
+        "outliers": false,
+        "signals_available": true
+      }
+    },
+    "result": {
+      "schema": "ltspice-mcp/store",
+      "store_version": 4,
+      "kind": "attached-analysis",
+      "top": {
+        "outcome": "partial",
+        "coverage": {
+          "runs_requested": 1,
+          "runs_analyzed": 0,
+          "missing_cases": {
+            "items": [
+              {
+                "label": "experiment",
+                "case_id": "AD8676_thermal_noise-case-0000",
+                "run_index": 0,
+                "code": "raw_not_produced",
+                "detail": "status 'failed' (missing_include): Simulation failed (no output generated)\n\nLog excerpt:\nd:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_ad8676-thermal-noise_1795599540_a14270a9\\exp_ad8676-thermal-noise_1795599540_a14270a9_case_0.net(34): File not found.\n.lib D:\\WORK\\LTspice\\AD8676\\AD8676.lib\n     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nSimulator exit code: 1"
+              }
+            ],
+            "total": 1,
+            "returned": 1,
+            "truncated": false,
+            "next_cursor": null
+          }
+        },
+        "observations": [],
+        "failures": [],
+        "source_hashes": [],
+        "result_set_id": "rs_0959ea768e70d3174939f4172f492c9c",
+        "cursor": null,
+        "next": null,
+        "signals_available": {}
+      },
+      "results": {
+        "meas": {
+          "facts": {
+            "metric": "measurements",
+            "reduced": [],
+            "warnings": []
+          },
+          "answer_rows": [],
+          "answer_total": 0,
+          "surface": "values",
+          "projection_presence": {}
+        }
+      },
+      "missing_offset": 0,
+      "coverage_cursor_base": "eyJib2R5Ijp7ImludHJhX2l0ZW0iOjAsIm1pc3Npbmdfb2Zmc2V0IjowLCJwb3NpdGlvbiI6MSwicmVzdWx0X3NldF9pZCI6InJzXzA5NTllYTc2OGU3MGQzMTc0OTM5ZjQxNzJmNDkyYzljIiwidmlldyI6eyJmaWVsZHMiOlsic291cmNlIiwiY2FzZV9pZCIsInJ1bl9pbmRleCIsInN0ZXBfaW5kZXgiLCJzdGVwX3ZhbHVlcyIsImFzc2lnbm1lbnRzIiwiY2lyY3VpdCIsImRlY2tfc2hhMjU2IiwicGxvdF9pbmRleCIsImRpYWxlY3QiLCJzbmFwc2hvdF9pZCIsInZhbHVlIl19LCJ3b3JrX2hhc2giOiIwZTQ3ZWZkYzg5NDAyZDVkZDUzODlmNTNjYTYzYTgzNDU3ZGE4NTkzNzJmZWJlMjdiMzg2YjViYjAyYmM4ZjU1In0sImNoZWNrIjoiZGY4OWIwYTZkODdlNGFmZGMxMzA5NTc1NWI2NjExMDA3M2NiNzNjMmRiOWY0ZTFhYWYxMmZjYmRlMTNiN2MwMiJ9",
+      "natural_cursor_base": "eyJib2R5Ijp7ImludHJhX2l0ZW0iOjAsIm1pc3Npbmdfb2Zmc2V0IjoxLCJwb3NpdGlvbiI6MSwicmVzdWx0X3NldF9pZCI6InJzXzA5NTllYTc2OGU3MGQzMTc0OTM5ZjQxNzJmNDkyYzljIiwidmlldyI6eyJmaWVsZHMiOlsic291cmNlIiwiY2FzZV9pZCIsInJ1bl9pbmRleCIsInN0ZXBfaW5kZXgiLCJzdGVwX3ZhbHVlcyIsImFzc2lnbm1lbnRzIiwiY2lyY3VpdCIsImRlY2tfc2hhMjU2IiwicGxvdF9pbmRleCIsImRpYWxlY3QiLCJzbmFwc2hvdF9pZCIsInZhbHVlIl19LCJ3b3JrX2hhc2giOiIwZTQ3ZWZkYzg5NDAyZDVkZDUzODlmNTNjYTYzYTgzNDU3ZGE4NTkzNzJmZWJlMjdiMzg2YjViYjAyYmM4ZjU1In0sImNoZWNrIjoiMTAzMzkwOGViODIyNTFmNTc5ZTExYjhlNmMxMmRjZjdkMzE5YTRkODQyZWFiNDEwNzY1MTIwMDM4NDA2YThmNCJ9",
+      "natural_has_next": false,
+      "natural_deferred": false
+    },
+    "error": null,
+    "started_at": "2026-11-25T04:39:04.134209-05:00",
+    "completed_at": "2026-11-25T04:39:04.198728-05:00",
+    "observations": []
+  },
+  "recovery": null
+}

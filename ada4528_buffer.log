@@ -1,0 +1,15 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\WORK\LTspice\.ltspice-mcp\runs\exp_ada4528-buffer_1797162222_bd5f60fe\exp_ada4528-buffer_1797162222_bd5f60fe_case_0.net
+Start Time: Sun Dec 13 19:43:45 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = modified trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.214 seconds.
+
+Files loaded:
+D:\WORK\LTspice\.ltspice-mcp\runs\exp_ada4528-buffer_1797162222_bd5f60fe\exp_ada4528-buffer_1797162222_bd5f60fe_case_0.net
+C:\Users\LiJinTao\AppData\Local\LTspice\lib\sub\ADA4528-1.sub
+

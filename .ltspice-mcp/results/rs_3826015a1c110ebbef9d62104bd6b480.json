@@ -1,0 +1,59 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "result-set",
+  "result_set_id": "rs_3826015a1c110ebbef9d62104bd6b480",
+  "created_at": "2026-11-25T04:37:54.134831-05:00",
+  "expires_at": "2026-11-26T04:37:54.134831-05:00",
+  "inputs": {
+    "working_dir": "d:\\WORK\\LTspice",
+    "sources": [
+      {
+        "other_raw": null,
+        "dialect": null,
+        "plot_index": null,
+        "job_id": "exp_ad8676-thermal-noise_1795599471_f5bbf813",
+        "path": null,
+        "runs": "all",
+        "label": "experiment"
+      }
+    ],
+    "group_by": [],
+    "step": null,
+    "all_steps": false,
+    "include": {
+      "per_run": null,
+      "outliers": false,
+      "signals_available": true,
+      "provenance": false,
+      "fields": null
+    },
+    "request_hash": "54fb26e8f12fe793bf0775141cbdb8d2b223c1c35a90e6da202ce59f71979bd0",
+    "resolved_runs": [],
+    "missing": [
+      {
+        "label": "experiment",
+        "case_id": "AD8676_thermal_noise-case-0000",
+        "run_index": 0,
+        "code": "raw_not_produced",
+        "detail": "status 'skipped' (lint_blocked): 2 blocking lint finding(s) prevented simulator submission"
+      }
+    ],
+    "observations": []
+  },
+  "work": [
+    {
+      "index": 0,
+      "recipe": {
+        "key": "meas",
+        "metric": "measurements"
+      }
+    }
+  ],
+  "source_manifests": [],
+  "source_jobs": {
+    "exp_ad8676-thermal-noise_1795599471_f5bbf813": "D:\\WORK\\LTspice\\.ltspice-mcp\\experiments\\exp_ad8676-thermal-noise_1795599471_f5bbf813.json"
+  },
+  "work_hash": "0e47efdc89402d5dd5389f53ca63a83457da859372febe27b386b5bb02bc8f55",
+  "snapshot_hash": "455ebf3a0281ef97b9346b867afcd65c3839998fe0e97dac1ce5e1d53945fef8"
+}

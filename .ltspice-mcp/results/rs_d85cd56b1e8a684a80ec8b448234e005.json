@@ -1,0 +1,59 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "result-set",
+  "result_set_id": "rs_d85cd56b1e8a684a80ec8b448234e005",
+  "created_at": "2026-11-24T06:29:16.288497-05:00",
+  "expires_at": "2026-11-25T06:29:16.288497-05:00",
+  "inputs": {
+    "working_dir": "d:\\WORK\\LTspice",
+    "sources": [
+      {
+        "other_raw": null,
+        "dialect": null,
+        "plot_index": null,
+        "job_id": "exp_ad8676-thermal-noise_1795519754_f9a36de8",
+        "path": null,
+        "runs": "all",
+        "label": "experiment"
+      }
+    ],
+    "group_by": [],
+    "step": null,
+    "all_steps": true,
+    "include": {
+      "per_run": null,
+      "outliers": false,
+      "signals_available": false,
+      "provenance": false,
+      "fields": null
+    },
+    "request_hash": "6588c75f1fe2caffbced054ae9824930e27856ea811f1665286519bf694d019d",
+    "resolved_runs": [],
+    "missing": [
+      {
+        "label": "experiment",
+        "case_id": "AD8676_thermal_noise-case-0000",
+        "run_index": 0,
+        "code": "raw_not_produced",
+        "detail": "status 'failed' (include_unstaged): Cannot stage reference 'AD8676.lib' from D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\ad8676-thermal-noise.run-af56be5cd992.net: referenced file does not exist: D:\\WORK\\LTspice\\AD8676\\AD8676.lib"
+      }
+    ],
+    "observations": []
+  },
+  "work": [
+    {
+      "index": 0,
+      "recipe": {
+        "key": "meas",
+        "metric": "measurements"
+      }
+    }
+  ],
+  "source_manifests": [],
+  "source_jobs": {
+    "exp_ad8676-thermal-noise_1795519754_f9a36de8": "D:\\WORK\\LTspice\\.ltspice-mcp\\experiments\\exp_ad8676-thermal-noise_1795519754_f9a36de8.json"
+  },
+  "work_hash": "0e47efdc89402d5dd5389f53ca63a83457da859372febe27b386b5bb02bc8f55",
+  "snapshot_hash": "5cbd6a4d5a254cdd2ba6d51dbd960f082a599cdcc01ac148751ff23da370700f"
+}

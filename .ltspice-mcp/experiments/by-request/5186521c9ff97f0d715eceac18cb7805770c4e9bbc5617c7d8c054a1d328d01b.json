@@ -1,0 +1,10 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "request-index",
+  "request_id": "req_1795511827_3ff96cf4",
+  "fingerprint": "a76f824409ac6cf93d47ccb144122d912ac4d6e75af338fbb4211ee542ca0db0",
+  "canonicalizer_version": 6,
+  "job_id": "exp_opamp-test_1795511827_b55f90ab",
+  "created_at": "2026-11-24T04:17:09.938081-05:00"
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "experiment",
+  "job_id": "exp_opamp-test_1795511757_308be0d5",
+  "request_id": "req_1795511757_2710eadb",
+  "fingerprint": "81ea5eb77a3331f409d195713e3b748b8e28bc8cb9fbfcb73bda637b0aa01cd2",
+  "canonicalizer_version": 6,
+  "control_token": "hCohZmNug4E2wIWZFrY9FRLip0XAXRIBfAG15a2bELI",
+  "pid": 29640,
+  "owner_start": {
+    "pid": 29640,
+    "start_marker": "birth:0x1.ac15572c5fadbp+30"
+  },
+  "simulator": "LTspice",
+  "status": "completed_with_failures",
+  "started_at": "2026-11-24T04:15:58.893061-05:00",
+  "completed_at": "2026-11-24T04:15:59.011743-05:00",
+  "error": null,
+  "output_folder": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795511757_308be0d5",
+  "simulator_executable": {
+    "path": "C:\\Users\\LiJinTao\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe",
+    "sha256": "0b64462b25fc4cee94e8026e0450ccdd76adf28944c7af29c2e3885a2fe57b04",
+    "bytes": 68078192,
+    "modified": "2025-12-14T22:09:50-05:00"
+  },
+  "completeness": {
+    "declared": 1,
+    "expanded": 1,
+    "submitted": 0,
+    "produced": 0,
+    "failed": 1,
+    "cancelled": 0,
+    "skipped": 0,
+    "reused": 0
+  },
+  "cases": [
+    {
+      "case_id": "opamp_test-case-0000",
+      "run_index": 0,
+      "circuit": "opamp_test",
+      "circuit_path": "D:\\WORK\\LTspice\\opamp_test.asc",
+      "staged_deck": "D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\opamp-test.run-ba655a477fd2.net",
+      "deck_sha256": "",
+      "assignments": {},
+      "status": "failed",
+      "raw_file": null,
+      "log_file": null,
+      "other_raws": [],
+      "error": "Cannot stage reference 'AD8676.lib' from D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\opamp-test.run-ba655a477fd2.net: referenced file does not exist: D:\\WORK\\LTspice\\AD8676.lib",
+      "failure_code": "include_unstaged",
+      "failure_evidence": null,
+      "observations": [],
+      "submitted_at": null,
+      "completed_at": null,
+      "run_token": "exp_opamp-test_1795511757_308be0d5_case_0",
+      "step_index": null,
+      "step_values": {},
+      "native_statistics": null,
+      "simulator_version": null,
+      "recovery": null
+    }
+  ],
+  "sources": [],
+  "failures": [
+    {
+      "case_id": "opamp_test-case-0000",
+      "code": "include_unstaged",
+      "message": "Cannot stage reference 'AD8676.lib' from D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\opamp-test.run-ba655a477fd2.net: referenced file does not exist: D:\\WORK\\LTspice\\AD8676.lib"
+    }
+  ],
+  "observations": [],
+  "artifacts": [],
+  "analysis": {
+    "status": "not_requested",
+    "request": null,
+    "result": null,
+    "error": null,
+    "started_at": null,
+    "completed_at": null,
+    "observations": []
+  },
+  "recovery": null
+}

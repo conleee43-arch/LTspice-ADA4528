@@ -1,0 +1,111 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "experiment",
+  "job_id": "exp_opamp-test_1795510581_ef9c54ff",
+  "request_id": "req_1795510581_4d58de8c",
+  "fingerprint": "f76166d20e513f59d331020cf875dd391fd2e4ec3c4243bfc456a03ab98e8916",
+  "canonicalizer_version": 6,
+  "control_token": "YN5CDIWCmUx7Wybvh5nMkn7PWoRXkMN26rnIyQXH8_U",
+  "pid": 28688,
+  "owner_start": {
+    "pid": 28688,
+    "start_marker": "birth:0x1.ac1544ceaec16p+30"
+  },
+  "simulator": "LTspice",
+  "status": "completed",
+  "started_at": "2026-11-24T03:56:23.731106-05:00",
+  "completed_at": "2026-11-24T03:56:24.470918-05:00",
+  "error": null,
+  "output_folder": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff",
+  "simulator_executable": {
+    "path": "C:\\Users\\LiJinTao\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe",
+    "sha256": "0b64462b25fc4cee94e8026e0450ccdd76adf28944c7af29c2e3885a2fe57b04",
+    "bytes": 68078192,
+    "modified": "2025-12-14T22:09:50-05:00"
+  },
+  "completeness": {
+    "declared": 1,
+    "expanded": 1,
+    "submitted": 1,
+    "produced": 1,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "reused": 0
+  },
+  "cases": [
+    {
+      "case_id": "opamp_test-case-0000",
+      "run_index": 0,
+      "circuit": "opamp_test",
+      "circuit_path": "D:\\WORK\\LTspice\\opamp_test.asc",
+      "staged_deck": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff\\staged\\opamp_test\\root-0\\case-0000.net",
+      "deck_sha256": "6892c1c5a408d6a5f727d21d7d04514e9d15cf1ae66c92af93bc6b0992e5ddb0",
+      "assignments": {},
+      "status": "produced",
+      "raw_file": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff\\exp_opamp-test_1795510581_ef9c54ff_case_0.raw",
+      "log_file": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff\\exp_opamp-test_1795510581_ef9c54ff_case_0.log",
+      "other_raws": [
+        "op"
+      ],
+      "error": null,
+      "failure_code": null,
+      "failure_evidence": null,
+      "observations": [],
+      "submitted_at": "2026-11-24T03:56:23.847205-05:00",
+      "completed_at": "2026-11-24T03:56:24.470806-05:00",
+      "run_token": "exp_opamp-test_1795510581_ef9c54ff_case_0",
+      "step_index": null,
+      "step_values": {},
+      "native_statistics": null,
+      "simulator_version": "LTspice 26.0.1 for Windows",
+      "recovery": null
+    }
+  ],
+  "sources": [
+    {
+      "circuit": "opamp_test",
+      "path": "D:\\WORK\\LTspice\\opamp_test.asc",
+      "sha256": "1d20c9aeea6349dc50124434be864fc06a5e7d3d8baa4fbdf434eed3a8d371e6",
+      "staged_deck": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff\\staged\\opamp_test\\root-0\\opamp-test.run-9c38e410e231.net",
+      "manifest": [
+        {
+          "path": "D:\\WORK\\LTspice\\.ltspice-mcp\\exports\\opamp-test.run-9c38e410e231.net",
+          "sha256": "6892c1c5a408d6a5f727d21d7d04514e9d15cf1ae66c92af93bc6b0992e5ddb0",
+          "staged": true,
+          "live": false,
+          "staged_path": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff\\staged\\opamp_test\\root-0\\opamp-test.run-9c38e410e231.net",
+          "reason": null,
+          "section": null
+        },
+        {
+          "path": "D:\\WORK\\LTspice\\opamp_test.asc",
+          "sha256": "1d20c9aeea6349dc50124434be864fc06a5e7d3d8baa4fbdf434eed3a8d371e6",
+          "staged": true,
+          "live": false,
+          "staged_path": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795510581_ef9c54ff\\staged\\opamp_test\\root-0\\opamp_test.asc",
+          "reason": null,
+          "section": null
+        }
+      ],
+      "linter_version": "12",
+      "simulator": "LTspice",
+      "dialect": "ltspice",
+      "lint_findings": []
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "artifacts": [],
+  "analysis": {
+    "status": "not_requested",
+    "request": null,
+    "result": null,
+    "error": null,
+    "started_at": null,
+    "completed_at": null,
+    "observations": []
+  },
+  "recovery": null
+}

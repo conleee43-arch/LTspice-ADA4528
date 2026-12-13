@@ -1,0 +1,10 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "request-index",
+  "request_id": "ad8676-thermal-noise-sweep-3",
+  "fingerprint": "a95371a9d1b7251697a149f7145652945bca6450e6a0f5a0d1f685cd3869098d",
+  "canonicalizer_version": 6,
+  "job_id": "exp_ad8676-thermal-noise_1795519782_6cf97388",
+  "created_at": "2026-11-24T06:29:44.665016-05:00"
+}

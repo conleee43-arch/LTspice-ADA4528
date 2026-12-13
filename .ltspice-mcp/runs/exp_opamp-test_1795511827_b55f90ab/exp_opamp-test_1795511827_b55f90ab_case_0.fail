@@ -1,0 +1,9 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\WORK\LTspice\.ltspice-mcp\runs\exp_opamp-test_1795511827_b55f90ab\exp_opamp-test_1795511827_b55f90ab_case_0.net
+Start Time: Tue Nov 24 17:17:10 2026
+D:\WORK\LTspice\.ltspice-mcp\runs\exp_opamp-test_1795511827_b55f90ab\exp_opamp-test_1795511827_b55f90ab_case_0.net(3): This sub-circuit cannot be instantiated because it contains these syntax errors:
+D:\WORK\LTspice\.ltspice-mcp\runs\exp_opamp-test_1795511827_b55f90ab\staged\opamp_test\root-0\AD8676.lib(19): Expected a sequence <directive or device instantiation end of line> here.
+###>֧A3 N005 3 4 N004 N010 Gm1={Gb} Ibias={Isy}<###
+
+X§U1 in fb vcc vee out AD8676 ;§pnba In+)In-)V+)V-)OUT
+                       ^^^^^^

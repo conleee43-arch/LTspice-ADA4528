@@ -1,0 +1,102 @@
+{
+  "schema": "ltspice-mcp/store",
+  "store_version": 4,
+  "kind": "experiment",
+  "job_id": "exp_opamp-test_1795509959_cc4b46f6",
+  "request_id": "req_1795509959_ac8691d1",
+  "fingerprint": "400f7d825d2195a961a60e96496e7987181cc605766332d419eb850096e511b2",
+  "canonicalizer_version": 6,
+  "control_token": "oi9sRz4r6_YTGV05cjJF4idN0MmqxMVibHGv8D9tHdM",
+  "pid": 22584,
+  "owner_start": {
+    "pid": 22584,
+    "start_marker": "birth:0x1.ac153b167609cp+30"
+  },
+  "simulator": "LTspice",
+  "status": "completed",
+  "started_at": "2026-11-24T03:46:00.179686-05:00",
+  "completed_at": "2026-11-24T03:46:01.073158-05:00",
+  "error": null,
+  "output_folder": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795509959_cc4b46f6",
+  "simulator_executable": {
+    "path": "C:\\Users\\LiJinTao\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe",
+    "sha256": "0b64462b25fc4cee94e8026e0450ccdd76adf28944c7af29c2e3885a2fe57b04",
+    "bytes": 68078192,
+    "modified": "2025-12-14T22:09:50-05:00"
+  },
+  "completeness": {
+    "declared": 1,
+    "expanded": 1,
+    "submitted": 1,
+    "produced": 1,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "reused": 0
+  },
+  "cases": [
+    {
+      "case_id": "opamp_test-case-0000",
+      "run_index": 0,
+      "circuit": "opamp_test",
+      "circuit_path": "D:\\WORK\\LTspice\\opamp_test.cir",
+      "staged_deck": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795509959_cc4b46f6\\staged\\opamp_test\\root-0\\case-0000.cir",
+      "deck_sha256": "32530627c9c2c82c97b8223ca0f37db09ff1e4105c2974e82cb9ad20de5af62e",
+      "assignments": {},
+      "status": "produced",
+      "raw_file": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795509959_cc4b46f6\\exp_opamp-test_1795509959_cc4b46f6_case_0.raw",
+      "log_file": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795509959_cc4b46f6\\exp_opamp-test_1795509959_cc4b46f6_case_0.log",
+      "other_raws": [
+        "op"
+      ],
+      "error": null,
+      "failure_code": null,
+      "failure_evidence": null,
+      "observations": [],
+      "submitted_at": "2026-11-24T03:46:00.378912-05:00",
+      "completed_at": "2026-11-24T03:46:01.073034-05:00",
+      "run_token": "exp_opamp-test_1795509959_cc4b46f6_case_0",
+      "step_index": null,
+      "step_values": {},
+      "native_statistics": null,
+      "simulator_version": "LTspice 26.0.1 for Windows",
+      "recovery": null
+    }
+  ],
+  "sources": [
+    {
+      "circuit": "opamp_test",
+      "path": "D:\\WORK\\LTspice\\opamp_test.cir",
+      "sha256": "32530627c9c2c82c97b8223ca0f37db09ff1e4105c2974e82cb9ad20de5af62e",
+      "staged_deck": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795509959_cc4b46f6\\staged\\opamp_test\\root-0\\opamp_test.cir",
+      "manifest": [
+        {
+          "path": "D:\\WORK\\LTspice\\opamp_test.cir",
+          "sha256": "32530627c9c2c82c97b8223ca0f37db09ff1e4105c2974e82cb9ad20de5af62e",
+          "staged": true,
+          "live": false,
+          "staged_path": "D:\\WORK\\LTspice\\.ltspice-mcp\\runs\\exp_opamp-test_1795509959_cc4b46f6\\staged\\opamp_test\\root-0\\opamp_test.cir",
+          "reason": null,
+          "section": null
+        }
+      ],
+      "linter_version": "12",
+      "simulator": "LTspice",
+      "dialect": "ltspice",
+      "lint_findings": []
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "artifacts": [],
+  "analysis": {
+    "status": "not_requested",
+    "request": null,
+    "result": null,
+    "error": null,
+    "started_at": null,
+    "completed_at": null,
+    "observations": []
+  },
+  "recovery": null
+}
