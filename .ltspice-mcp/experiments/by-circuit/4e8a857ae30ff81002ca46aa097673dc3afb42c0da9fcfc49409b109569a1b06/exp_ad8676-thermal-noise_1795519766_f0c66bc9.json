@@ -1,8 +1,0 @@
-{
-  "schema": "ltspice-mcp/store",
-  "store_version": 4,
-  "kind": "circuit-index",
-  "job_id": "exp_ad8676-thermal-noise_1795519766_f0c66bc9",
-  "circuit": "D:\\WORK\\LTspice\\AD8676\\AD8676_thermal_noise.asc",
-  "created_at": "2026-11-24T06:29:28.832482-05:00"
-}

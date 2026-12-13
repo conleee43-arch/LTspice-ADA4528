@@ -1,8 +1,0 @@
-{
-  "schema": "ltspice-mcp/store",
-  "store_version": 4,
-  "kind": "circuit-index",
-  "job_id": "exp_opamp-test_1795509959_cc4b46f6",
-  "circuit": "D:\\WORK\\LTspice\\opamp_test.cir",
-  "created_at": "2026-11-24T03:46:00.313970-05:00"
-}
